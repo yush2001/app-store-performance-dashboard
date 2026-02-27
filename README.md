@@ -132,13 +132,8 @@ app-store-performance-dashboard/
 ├── tableau/
 │   └── Appstore Performance.twbx # Tableau workbook
 ├── README.md
-├── LICENSE
-└── .gitignore
+
 ```
-
-## License
-
-MIT License - see [LICENSE](LICENSE) for details.
 
 ---
 
