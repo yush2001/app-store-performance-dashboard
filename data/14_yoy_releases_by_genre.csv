@@ -1,0 +1,232 @@
+release_year,Primary_Genre,new_apps,new_paid_apps,avg_rating
+2021,Games,28498,1418,1.76
+2021,Business,22952,190,0.72
+2021,Food & Drink,22406,98,0.51
+2021,Education,17596,1378,1.02
+2021,Utilities,16997,899,0.79
+2021,Shopping,16819,20,1.14
+2021,Lifestyle,14606,272,1.02
+2021,Health & Fitness,13078,336,1.18
+2021,Productivity,11259,534,0.83
+2021,Entertainment,8035,325,1.28
+2021,Finance,7990,160,1.24
+2021,Travel,6754,105,0.69
+2021,Social Networking,6169,75,1.53
+2021,Sports,5394,182,1.01
+2021,Medical,4070,162,0.97
+2021,Music,3323,326,1.58
+2021,Photo & Video,2412,251,1.85
+2021,News,2394,13,0.77
+2021,Reference,1832,133,1.34
+2021,Navigation,1682,84,0.76
+2021,Book,1426,110,1.26
+2021,Stickers,765,583,0.83
+2021,Graphics & Design,758,106,1.94
+2021,Developer Tools,537,121,0.9
+2021,Weather,313,20,1.33
+2021,Magazines & Newspapers,135,0,0.72
+2020,Games,30433,1811,2.41
+2020,Business,25833,257,1.1
+2020,Education,19686,1748,1.45
+2020,Food & Drink,17944,125,1.09
+2020,Utilities,17863,1056,1.17
+2020,Lifestyle,16768,603,1.59
+2020,Shopping,14709,26,1.49
+2020,Health & Fitness,13952,406,1.76
+2020,Productivity,12064,662,1.21
+2020,Entertainment,8367,503,1.76
+2020,Finance,7899,168,1.76
+2020,Travel,7042,243,1.05
+2020,Social Networking,5644,152,1.92
+2020,Sports,5450,204,1.35
+2020,Medical,5084,235,1.5
+2020,Music,4084,507,2.01
+2020,Photo & Video,3054,428,2.33
+2020,News,3038,29,1.1
+2020,Reference,2219,266,2.02
+2020,Navigation,1873,143,1.13
+2020,Stickers,1623,1278,1.3
+2020,Book,1394,93,1.93
+2020,Graphics & Design,741,159,2.34
+2020,Developer Tools,465,111,1.3
+2020,Weather,401,56,2.1
+2020,Magazines & Newspapers,107,0,1.36
+2019,Business,22125,256,1.28
+2019,Games,20897,1766,2.81
+2019,Education,16244,1513,1.62
+2019,Utilities,14457,995,1.31
+2019,Lifestyle,12603,287,1.84
+2019,Productivity,9264,617,1.34
+2019,Health & Fitness,8780,346,2.02
+2019,Food & Drink,7424,82,1.35
+2019,Entertainment,6918,426,1.88
+2019,Travel,6527,501,1.26
+2019,Finance,6226,138,2.04
+2019,Shopping,6113,21,1.75
+2019,Sports,4262,325,1.8
+2019,Medical,3887,224,1.58
+2019,Social Networking,3778,87,1.98
+2019,Music,3370,488,2.22
+2019,Photo & Video,2635,397,2.42
+2019,News,2432,18,1.27
+2019,Reference,2227,256,2.1
+2019,Stickers,2151,1741,1.29
+2019,Navigation,1671,120,1.29
+2019,Book,1025,63,2.07
+2019,Weather,323,56,2.46
+2019,Developer Tools,185,91,0.74
+2019,Graphics & Design,148,47,2.06
+2019,Magazines & Newspapers,126,1,1.15
+2018,Games,19621,1378,2.76
+2018,Business,16106,227,1.41
+2018,Education,13171,1301,1.82
+2018,Utilities,11278,1005,1.48
+2018,Lifestyle,9770,313,1.85
+2018,Food & Drink,7126,100,1.0
+2018,Productivity,6890,539,1.49
+2018,Health & Fitness,6668,279,2.05
+2018,Entertainment,5829,347,2.11
+2018,Finance,5311,148,2.1
+2018,Travel,4883,304,1.42
+2018,Shopping,3799,22,1.87
+2018,Sports,3447,222,1.82
+2018,Medical,3293,199,1.78
+2018,Social Networking,2791,120,2.09
+2018,Music,2783,512,2.32
+2018,Photo & Video,2663,434,2.5
+2018,Stickers,2629,2086,1.2
+2018,News,1953,25,1.44
+2018,Reference,1943,269,2.07
+2018,Navigation,1362,123,1.58
+2018,Book,1010,83,2.17
+2018,Weather,304,37,2.67
+2018,Graphics & Design,158,98,1.26
+2018,Developer Tools,144,65,1.03
+2018,Magazines & Newspapers,127,1,1.46
+2017,Games,23815,1556,2.49
+2017,Education,12844,1460,1.88
+2017,Business,12025,234,1.48
+2017,Utilities,8990,804,1.58
+2017,Lifestyle,8589,244,1.94
+2017,Food & Drink,6966,61,1.64
+2017,Entertainment,5863,445,2.12
+2017,Health & Fitness,5607,276,1.97
+2017,Productivity,5544,538,1.58
+2017,Finance,4237,133,2.28
+2017,Travel,4063,250,1.53
+2017,Photo & Video,3411,550,2.29
+2017,Music,3252,471,2.34
+2017,Sports,3142,184,1.83
+2017,Shopping,2924,28,1.73
+2017,Medical,2848,199,1.9
+2017,Stickers,2810,1744,1.65
+2017,Social Networking,2381,76,2.27
+2017,News,1959,22,1.6
+2017,Reference,1907,293,2.15
+2017,Navigation,1371,150,1.48
+2017,Book,1025,98,2.09
+2017,Weather,352,53,2.66
+2017,Graphics & Design,174,116,0.83
+2017,Magazines & Newspapers,153,0,1.71
+2017,Developer Tools,104,62,0.67
+2016,Games,26175,1793,2.44
+2016,Education,11795,2025,1.89
+2016,Business,9757,308,1.46
+2016,Lifestyle,7809,280,2.06
+2016,Utilities,7578,930,1.63
+2016,Entertainment,6194,489,2.12
+2016,Food & Drink,5384,70,1.66
+2016,Travel,5185,689,1.11
+2016,Health & Fitness,4689,375,1.98
+2016,Productivity,4445,603,1.65
+2016,Photo & Video,4325,646,1.99
+2016,Finance,3575,116,2.41
+2016,Music,3307,536,2.06
+2016,Sports,2778,284,1.84
+2016,Medical,2662,247,1.84
+2016,Stickers,2428,1433,2.1
+2016,Shopping,2377,33,1.55
+2016,Reference,2177,369,1.99
+2016,News,1979,25,1.62
+2016,Social Networking,1888,81,2.36
+2016,Book,1569,176,2.02
+2016,Navigation,1313,217,1.46
+2016,Weather,356,56,2.35
+2016,Graphics & Design,258,199,0.37
+2016,Magazines & Newspapers,218,0,1.32
+2016,Developer Tools,131,68,0.17
+2015,Games,16009,1691,2.69
+2015,Education,8600,1726,2.0
+2015,Business,7077,241,1.53
+2015,Utilities,5482,1014,1.77
+2015,Lifestyle,5158,251,2.16
+2015,Entertainment,3862,353,2.26
+2015,Health & Fitness,3205,331,2.16
+2015,Productivity,3145,524,1.85
+2015,Food & Drink,3119,86,1.78
+2015,Travel,2840,252,1.46
+2015,Finance,2690,137,2.57
+2015,Music,2672,643,2.08
+2015,Photo & Video,2624,525,2.31
+2015,Sports,2149,198,1.99
+2015,Medical,1884,217,2.01
+2015,Reference,1676,283,2.07
+2015,News,1522,20,1.73
+2015,Book,1238,150,2.25
+2015,Social Networking,1075,45,2.4
+2015,Shopping,1017,29,1.9
+2015,Navigation,916,169,1.85
+2015,Weather,347,56,2.62
+2015,Graphics & Design,134,99,0.46
+2015,Magazines & Newspapers,118,1,1.02
+2015,Developer Tools,102,58,0.23
+2014,Games,11415,1224,3.09
+2014,Education,6445,1484,2.25
+2014,Business,4891,291,1.69
+2014,Utilities,3846,732,2.0
+2014,Lifestyle,3375,274,2.44
+2014,Entertainment,2697,215,2.46
+2014,Finance,2378,110,2.87
+2014,Productivity,2304,479,2.03
+2014,Travel,2031,168,1.56
+2014,Music,1941,424,2.54
+2014,Health & Fitness,1825,253,2.56
+2014,Photo & Video,1750,427,2.51
+2014,Sports,1551,169,2.13
+2014,Medical,1435,201,2.04
+2014,Food & Drink,1338,61,2.32
+2014,News,1295,19,2.03
+2014,Reference,1273,244,2.41
+2014,Book,900,181,2.35
+2014,Shopping,709,29,2.82
+2014,Navigation,689,111,2.03
+2014,Social Networking,683,42,2.36
+2014,Weather,310,51,2.99
+2014,Graphics & Design,107,76,0.52
+2014,Developer Tools,86,60,0.17
+2014,Magazines & Newspapers,47,0,1.56
+2013,Games,7263,1014,3.35
+2013,Education,5064,1528,2.52
+2013,Business,3400,225,1.9
+2013,Utilities,2683,623,2.21
+2013,Lifestyle,2351,186,2.61
+2013,Finance,1819,102,3.15
+2013,Productivity,1732,459,2.3
+2013,Entertainment,1723,217,2.74
+2013,Music,1672,414,2.59
+2013,Travel,1554,221,2.0
+2013,Photo & Video,1318,439,2.66
+2013,Health & Fitness,1222,222,2.77
+2013,Sports,1211,142,2.28
+2013,Medical,1110,194,2.29
+2013,News,1090,20,2.29
+2013,Reference,952,253,2.8
+2013,Food & Drink,731,64,2.75
+2013,Book,617,160,2.88
+2013,Navigation,533,116,2.28
+2013,Shopping,425,16,2.61
+2013,Social Networking,406,43,2.91
+2013,Weather,235,43,3.08
+2013,Graphics & Design,136,97,0.39
+2013,Magazines & Newspapers,98,0,3.17
+2013,Developer Tools,82,55,0.1

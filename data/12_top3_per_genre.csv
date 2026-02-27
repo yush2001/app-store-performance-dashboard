@@ -1,0 +1,79 @@
+App_Name,Primary_Genre,Price,Free,Average_User_Rating,Reviews,Developer,genre_rank
+Audible audiobooks & podcasts,Book,0.0,1,4.85558,3769815,"Audible, Inc.",1
+Amazon Kindle,Book,0.0,1,4.84643,3233670,AMZN Mobile LLC,2
+"Libby, by OverDrive",Book,0.0,1,4.83564,1592907,"OverDrive, Inc.",3
+ZOOM Cloud Meetings,Business,0.0,1,4.57988,2040151,Zoom,1
+Indeed Job Search,Business,0.0,1,4.74927,1948402,Indeed Inc.,2
+ADP Mobile Solutions,Business,0.0,1,4.69186,1945272,"ADP, Inc",3
+TestFlight,Developer Tools,0.0,1,4.74216,613670,Apple,1
+App Store Connect,Developer Tools,0.0,1,4.64776,9786,Apple,2
+GitHub,Developer Tools,0.0,1,4.80508,8629,GitHub,3
+Canvas Student,Education,0.0,1,4.65418,2147317,Instructure Inc.,1
+Google Classroom,Education,0.0,1,1.51968,2113858,Google LLC,2
+ClassDojo,Education,0.0,1,4.84227,1889365,"ClassDojo, Inc.",3
+TikTok,Entertainment,0.0,1,4.73975,10598509,TikTok Pte. Ltd.,1
+Amazon Prime Video,Entertainment,0.0,1,4.7896,2498603,AMZN Mobile LLC,2
+Fandango Movie Tickets & Times,Entertainment,0.0,1,4.84614,1785601,Fandango,3
+Venmo,Finance,0.0,1,4.86932,12634191,Venmo,1
+Wells Fargo Mobile,Finance,0.0,1,4.84314,6275778,Wells Fargo,2
+PayPal: Mobile Cash,Finance,0.0,1,4.81876,5962807,"PayPal, Inc.",3
+DoorDash - Food Delivery,Food & Drink,0.0,1,4.76992,12517538,"DoorDash, Inc.",1
+Domino's Pizza USA,Food & Drink,0.0,1,4.788,5019198,Domino's Pizza LLC,2
+Uber Eats: Food Delivery,Food & Drink,0.0,1,4.77168,4228103,"Uber Technologies, Inc.",3
+Roblox,Games,0.0,1,4.56562,6127588,Roblox Corporation,1
+Sniper 3D: Gun Shooting Games,Games,0.0,1,4.7629,2538582,Fun Games For Free,2
+Episode - Choose Your Story,Games,0.0,1,4.67598,2334130,Episode Interactive,3
+Cricut Design Space,Graphics & Design,0.0,1,4.76476,306916,"Cricut, Inc.",1
+Sketchbook®,Graphics & Design,0.0,1,4.80375,211412,"Sketchbook, Inc",2
+Adobe Spark Post: Design Maker,Graphics & Design,0.0,1,4.85551,184152,Adobe Inc.,3
+WW Weight Watchers Reimagined,Health & Fitness,0.0,1,4.83287,1658070,"WW International, Inc.",1
+Calm: Sleep & Meditation,Health & Fitness,0.0,1,4.76658,1337999,Calm.com,2
+MyFitnessPal,Health & Fitness,0.0,1,4.74782,1312746,"MyFitnessPal, Inc.",3
+Zillow Real Estate & Rentals,Lifestyle,0.0,1,4.79263,5771436,Zillow.com,1
+Pinterest,Lifestyle,0.0,1,4.80604,3996473,Pinterest,2
+Amazon Alexa,Lifestyle,0.0,1,4.63676,3115853,AMZN Mobile LLC,3
+ZINIO - Magazine Newsstand,Magazines & Newspapers,0.0,1,4.59734,12547,Zinio LLC,1
+Word Among Us Mass Edition,Magazines & Newspapers,0.0,1,4.92699,9807,The Word Among Us,2
+National Geographic,Magazines & Newspapers,0.0,1,4.83018,7178,Disney,3
+GoodRx: Prescription Coupons,Medical,0.0,1,4.83746,584872,GoodRx,1
+Teladoc | Online Doctor Visits,Medical,0.0,1,4.80317,340621,Teladoc,2
+"Leafly: Find weed, order weed",Medical,0.0,1,4.83122,229837,Leafly,3
+Spotify New Music and Podcasts,Music,0.0,1,4.78328,18893225,Spotify Ltd.,1
+Pandora: Music & Podcasts,Music,0.0,1,4.78196,8297798,"Pandora Media, Inc.",2
+Shazam: Music Discovery,Music,0.0,1,4.89724,5895638,Shazam Entertainment Ltd.,3
+Google Maps,Navigation,0.0,1,4.71774,4132208,Google LLC,1
+Waze Navigation & Live Traffic,Navigation,0.0,1,4.85691,2995938,Waze Inc.,2
+ParkMobile - Find Parking,Navigation,0.0,1,4.75331,1201057,"Parkmobile USA, Inc.",3
+Reddit,News,0.0,1,4.83381,2079279,reddit,1
+CNN: Breaking US & World News,News,0.0,1,4.78078,1353849,"CNN Interactive Group, Inc.",2
+Nextdoor: Local Neighborhood,News,0.0,1,4.70939,1098887,Nextdoor,3
+"YouTube: Watch, Listen, Stream",Photo & Video,0.0,1,4.68757,22685334,Google LLC,1
+Instagram,Photo & Video,0.0,1,4.7468,21839585,"Instagram, Inc.",2
+Twitch: Live Game Streaming,Photo & Video,0.0,1,4.73697,1516630,"Twitch Interactive, Inc.",3
+Google Drive,Productivity,0.0,1,4.76539,4371475,Google LLC,1
+Yahoo Mail - Organized Email,Productivity,0.0,1,4.67056,2678685,Yahoo,2
+HP Smart,Productivity,0.0,1,4.78786,2228662,HP Inc.,3
+Bible,Reference,0.0,1,4.90797,7181127,Life.Church,1
+"Muslim Pro: Quran, Azan, Islam",Reference,0.0,1,4.72916,400804,Bitsmedia Pte Ltd,2
+Bible KJV - Daily Bible Verse,Reference,0.0,1,4.8711,314515,"iDailybread Co., Limited",3
+Amazon Shopping,Shopping,0.0,1,4.8351,4349737,AMZN Mobile LLC,1
+OfferUp - Buy. Sell. Letgo.,Shopping,0.0,1,4.77965,4047742,OfferUp Inc.,2
+Target,Shopping,0.0,1,4.897,3749025,Target,3
+WhatsApp Messenger,Social Networking,0.0,1,4.69416,9090956,WhatsApp Inc.,1
+Marco Polo - Stay in Touch,Social Networking,0.0,1,4.75746,1903982,Joya Communications,2
+"Discord - Talk, Chat & Hangout",Social Networking,0.0,1,4.75649,1816136,"Discord, Inc.",3
+ESPN Fantasy Sports & More,Sports,0.0,1,4.74927,1274874,Disney,1
+ESPN: Live Sports & Scores,Sports,0.0,1,4.5788,1167290,Disney,2
+GameChanger Baseball Softball,Sports,0.0,1,4.81708,718652,"GameChanger Media, Inc.",3
+Aminal Stickers,Stickers,0.0,1,4.55809,4105,Ronnie Nguyen,1
+Swapper: Reverse Text Bubbles,Stickers,0.0,1,1.53234,3092,Arturo Estrada De Leon,2
+Mochj Cat,Stickers,0.0,1,4.83344,3074,Luu Thi Tuyet Minh,3
+Lyft,Travel,0.0,1,4.91553,10241777,"Lyft, Inc.",1
+Southwest Airlines,Travel,0.0,1,4.84724,4565266,Southwest Airlines Co.,2
+Fly Delta,Travel,0.0,1,4.83158,3844586,"Delta Air Lines, Inc.",3
+My Verizon,Utilities,0.0,1,4.6265,4425434,Verizon Wireless,1
+T-Mobile,Utilities,0.0,1,4.78685,2428970,T-Mobile,2
+My Spectrum,Utilities,0.0,1,4.73691,1254930,Charter Communications,3
+Weather - The Weather Channel,Weather,0.0,1,4.72518,3026906,The Weather Channel Interactive,1
+AccuWeather: Weather Alerts,Weather,0.0,1,4.62316,1488078,"AccuWeather International, Inc.",2
+WeatherBug – Weather Forecast,Weather,0.0,1,4.72771,986156,WeatherBug,3
